@@ -1,5 +1,5 @@
 
-### **http://localhost:3001/register**
+### **http://localhost:3001/register** POST
 
 |params|type|comment|
 |---|---|---|
@@ -31,7 +31,7 @@
 ```
 
 
-### **http://localhost:3001/login**
+### **http://localhost:3001/login** POST
 
 |params|type|comment|
 |---|---|---|
@@ -67,7 +67,7 @@
 }
 ```
 
-### **http://localhost:3001/logout**
+### **http://localhost:3001/logout** GET
 
 **response**:
 ```json
@@ -84,4 +84,34 @@
   "message": "Logout succeed.",
   "data": {}
 }
+```
+
+### **http://localhost:3001/addItem** POST
+
+|params|type|comment|
+|---|---|---|
+|id|string|required|
+|title|string|required|
+|updatedAt|string|required|
+|size|string|optional, default: "-"|
+|type|string|optional, default: "file"|
+|parentId|string|optional, default: its own id|
+
+**response**
+```json
+
+
+```
+
+### **http://localhost:3001/getItemList** GET
+
+|params|type|comment|
+|---|---|---|
+|username|string|required, en: "LeoPeng"|
+|password|string|required, min-length: 6, en: "123456"|
+
+**response**
+```json
+
+
 ```
