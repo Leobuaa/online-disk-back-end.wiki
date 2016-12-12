@@ -100,7 +100,6 @@
 **response**
 ```json
 
-
 ```
 
 ### **http://localhost:3001/getItemList** GET
