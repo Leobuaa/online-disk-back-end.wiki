@@ -106,8 +106,7 @@
 
 |params|type|comment|
 |---|---|---|
-|username|string|required, en: "LeoPeng"|
-|password|string|required, min-length: 6, en: "123456"|
+|parentId|string|required|
 
 **response**
 ```json
